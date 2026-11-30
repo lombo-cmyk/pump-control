@@ -14,6 +14,17 @@
 | `TEMPERATURE_OUT_ID`        |   True    | `str`  | Outside temperature sensor device id                                  |
 | `RUNNING_INDICATOR_PIN`     |   False   | `int`  | Blinking LED indicating running device pin                            |
 
+## .env file content for AWS comms. All or nothing
+| Variable                    | Mandatory |  type  |                            Description                                |
+|-----------------------------|-----------|--------|-----------------------------------------------------------------------|
+| `AWS_MQTT_EP`               |   False   | `bool` | AWS IoT MQTT Device data endpoint                                     |
+| `AWS_MQTT_PORT`             |   False   | `bool` | AWS IoT MQTT port                                                     |
+| `AWS_THING_NAME`            |   False   | `bool` | AWS IoT thing name                                                    |
+| `AWS_CA_CERT`               |   False   | `bool` | AWS CA cert                                                           |
+| `AWS_DEVICE_CERT`           |   False   | `bool` | AWS device cert                                                       |
+| `AWS_DEVICE_KEY`            |   False   | `bool` | AWS device private key                                                |
+
+
 ## Enable one-wire
 * `sudo raspi-config`
 * `Interfacing Options` -> `One-wire` -> `enable`
