@@ -4,13 +4,14 @@ import time
 import schedule
 from gpiozero import DigitalOutputDevice
 
+from pump_control_common.utils.env import config
+
 from air_control.actuator.base import BaseActuator
 from air_control.actuator.device import Actuator
 from air_control.actuator.mock import MockActuator
 from air_control.temperature.base import BaseTemperature
 from air_control.temperature.device import TemperatureReader
 from air_control.temperature.mock import MockTemperature
-from air_control.utils.env import config
 
 
 class Service:
@@ -44,6 +45,7 @@ class Service:
             self.input_actuator.move_right()
             self.output_actuator.move_right()
 
+    @staticmethod
     def get_indicator_pin() -> DigitalOutputDevice | None:
         p = config.get("RUNNING_INDICATOR_PIN")
         return DigitalOutputDevice(p) if p else None

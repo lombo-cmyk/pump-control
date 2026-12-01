@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=70.1.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pump_control_common"
+version = "0.0.1"
+authors = [
+  { name="lombo-cmyk"},
+]
+requires-python = ">=3.8"

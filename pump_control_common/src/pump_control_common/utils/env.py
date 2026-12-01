@@ -1,6 +1,6 @@
 from dotenv import dotenv_values
 
-from air_control.utils.singleton import singleton
+from pump_control_common.utils.singleton import singleton
 
 
 @singleton

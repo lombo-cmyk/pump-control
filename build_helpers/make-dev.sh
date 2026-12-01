@@ -9,7 +9,7 @@ source venv/bin/activate
 
 python -m pip install --upgrade pip
 
-for w in air_control
+for w in pump_control_common air_control
 do
   echo "Installing requirements for $w"
   python -m pip install -r "$w/requirements.txt" -q
@@ -17,7 +17,7 @@ done
 echo "Installing test requirements"
 python -m pip install -r ./build_helpers/requirements-test.txt -q
 
-for module in air_control
+for module in pump_control_common air_control
 do
   echo "Installing module $module"
   python -m pip install -e "./$module" -q

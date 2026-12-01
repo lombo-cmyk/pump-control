@@ -8,5 +8,5 @@ version = "0.0.1"
 authors = [
   { name="lombo-cmyk"},
 ]
-readme = "README.md"
 requires-python = ">=3.8"
+dependencies = ["pump_control_common==0.0.1"]
