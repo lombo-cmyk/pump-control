@@ -17,3 +17,17 @@ services:
       - ./logs:/var/logs
       - .env:/usr/src/app/config/.env
     restart: always
+  aws_iot_mqtt:
+    container_name: aws_iot_mqtt
+    mem_limit: 128M
+    build:
+      context: ./
+      dockerfile: ./aws_iot_mqtt/Dockerfile
+    environment:
+      - PYTHONUNBUFFERED=1
+      - LOG_LEVEL=debug
+      - TZ=Europe/Warsaw
+    volumes:
+      - ./logs:/var/logs
+      - .env:/usr/src/app/config/.env
+    restart: always
