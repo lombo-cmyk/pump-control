@@ -3,7 +3,7 @@
 source venv/bin/activate
 
 results=()
-for w in air_control
+for w in air_control aws_iot_mqtt
 do
   echo "Running $w tests"
   pytest "./$w/"
